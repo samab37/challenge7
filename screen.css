@@ -2,3 +2,86 @@
 a.active {
     font-weight: bold;
 }
+
+.nav-pills .nav-link.active {
+    background-color: #F8F7F4;
+    color: black;
+}
+
+.nav-pills .dropdown-toggle {
+    border: 1px solid #d3d3d3;
+}
+
+.nav-pills .nav-link.dropdown-toggle {
+    font-weight: normal;
+}
+
+.nav-pills .nav-link {
+    color: black;
+    font-weight: bold;
+}
+
+
+nav ul {
+    gap: 30px;
+    margin-left: 40px;
+    margin-top: 30px;
+}
+
+nav ul li:last-child .nav-link {
+    border: 1px solid #d3d3d3;
+    border-radius: 20px;
+    padding-left: 25px;
+    padding-right: 25px;
+    font-weight: normal;
+}
+
+nav ul li:last-child {
+    margin-left: auto;
+    margin-right: 40px;
+}
+
+main {
+    margin-top: 50px;
+    margin-right: 40px;
+    margin-left: 40px;
+    margin-bottom: 50px;
+
+}
+
+.profile {
+    width:30px;
+}
+
+.card {
+    border: none;
+}
+
+.card-img-top {
+    border-radius: 15px;
+}
+
+.label {
+    color: white;
+    background-color: #CCCCCC;
+    padding-left: 5px;
+    padding-right: 5px;
+    border-radius: 8px;
+    margin-top: 15px;
+    font-size: 12px;
+}
+
+.username {
+    margin-top: 15px;
+    font-size: 18px;
+}
+
+.card-body p {
+    margin: 0;
+}
+
+.card-body {
+    margin: 0;
+    padding-left: 0;
+    padding-top: 10px;
+}
