@@ -3,6 +3,12 @@ a.active {
     font-weight: bold;
 }
 
+nav ul {
+    gap: 30px;
+    margin-left: 40px;
+    margin-top: 30px;
+}
+
 .nav-pills .nav-link.active {
     background-color: #F8F7F4;
     color: black;
@@ -22,11 +28,6 @@ a.active {
 }
 
 
-nav ul {
-    gap: 30px;
-    margin-left: 40px;
-    margin-top: 30px;
-}
 
 nav ul li:last-child .nav-link {
     border: 1px solid #d3d3d3;
